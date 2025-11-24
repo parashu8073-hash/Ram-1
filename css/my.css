@@ -1,0 +1,68 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+  color: black;
+  background-color: gray;
+}
+header {
+  height: 100px;
+  background-color: blue;
+  text-transform: capitalize;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+#wises {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+}
+#wel {
+  background-color: black;
+  color: white;
+  font-size: 20px;
+  height: 50px;
+  width: 400px;
+  text-transform: capitalize;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 70px;
+  margin-right: 70px;
+  margin-top: 50px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+}
+#link {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+}
+#click {
+  background-color: rgba(255, 255, 255, 0.404);
+  color: black;
+  font-size: 20px;
+  height: 30px;
+  width: 150px;
+  text-transform: capitalize;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-left: 195px;
+  margin-right: 195px;
+  margin-top: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: 2px solid black;
+  box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+}
+pre {
+  text-transform: capitalize;
+}
